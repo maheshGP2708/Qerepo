@@ -1,0 +1,34 @@
+Selenium Waits
+* Implicit wait: Change the default wait time of Selenium -> implicitlyWait(Duration.ofMillis(5))
+    * Is applied to the entire webdriver session
+    * default poll time of 500ms
+    * Waits till the elements is present
+* Explicit wait: Wait until an expected condition is satisfied within a timeout time
+    * Is only applied to a specific element
+    * Uses a WebDriverWait class object or a FluentWait class object
+    * Initialize Syntax: WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+    * Wait usage: wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("elementId")));
+    * default poll time of 500ms
+    * Ignore all WebElement exceptions except NoSuchElementException
+    * FluentWait: Similar to explicit wait but allows you to specify the polling frequency and ignore specific exceptions
+        * Initialize Syntax: FluentWait<WebDriver> wait = new FluentWait<>(driver)
+            .withTimeout(Duration.ofSeconds(10))
+            .pollingEvery(Duration.ofMillis(200))
+            .ignoring(NoSuchElementException.class, StaleElementReferenceException.class);
+        * Wait usage: wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("elementId")));
+        
+        To select an option:
+dropdown.selectByIndex()
+dropdown.selectByValue()
+dropdown.selectByVisibleText() {recommended}
+
+To verify the selected option:
+dropdown.getFirstSelectedOption() -> WebElement
+
+To get all the options
+dropdown.getOptions() -> List<WebElement>
+
+#switchto() for Alerts 
+*js alerts -> dismiss() n accept() n getText()
+*windows or tabs -> getWindowsHandles() and getWindowsHandle()
+ 

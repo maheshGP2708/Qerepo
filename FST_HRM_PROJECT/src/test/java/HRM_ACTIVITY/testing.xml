@@ -1,0 +1,11 @@
+<suite name="Suite">
+  <test name="HRM Test">
+
+    <parameter name="gender" value="male"/>
+
+    <classes>
+      <class name="HRM_ACTIVITY.activity5HRM"/>
+    </classes>
+
+  </test>
+</suite>

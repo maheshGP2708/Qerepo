@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="FST TestNG" parallel="classes">
+    <test name="testngTest">
+    	<groups>
+    		<run>
+    			<include name="headers"></include>
+    			<include name="buttons"></include>
+    		</run>
+    	</groups>
+        <classes>
+            <class name="Activites.TestActivity1" />
+            <class name="Activites.TestActivity2"/>
+            <class name="Activites.Testactivity3"/>
+        </classes>
+    </test>
+    <test name="examples">
+    	<classes>
+    		<class name="FirstTest"/>
+    	</classes>
+    </test>
+</suite>

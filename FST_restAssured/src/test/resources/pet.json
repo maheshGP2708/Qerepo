@@ -1,0 +1,23 @@
+{
+	
+    "name": "Riley",
+    "species": "CAT",
+    "breed": "Calico",
+    "ageMonths": 24,
+    "size": "SMALL",
+    "color": "Orange",
+    "gender": "MALE",
+    "goodWithKids": false,
+    "price": "2500.00",
+    "currency": "INR",
+    "status": "PENDING",
+    "description": "Fussy cat that doesn't play with kids.",
+    "medicalInfo": {
+        "vaccinated": true,
+        "spayedNeutered": true,
+        "microchipped": true,
+        "specialNeeds": false,
+        "healthNotes": "Up to date on all vaccinations"
+    }
+	
+}

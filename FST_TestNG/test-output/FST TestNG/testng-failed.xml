@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [FST TestNG]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="testngTest(failed)">
+    <classes>
+      <class name="Activites.TestActivity1">
+        <methods>
+          <include name="TestRedirect"/>
+          <include name="setUp"/>
+          <include name="close"/>
+        </methods>
+      </class> <!-- Activites.TestActivity1 -->
+    </classes>
+  </test> <!-- testngTest(failed) -->
+</suite> <!-- Failed suite [FST TestNG] -->

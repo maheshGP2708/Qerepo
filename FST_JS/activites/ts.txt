@@ -1,0 +1,67 @@
+## The Dynamic Greeting (Variables & Template Literals)
+### The Goal
+* Create a function that takes a name and an age, then returns a formatted string that prints the year in which they turn 100.
+### TS Task
+Ensure the name is a string and age is a number.
+
+## FizzBuzz 2.0 (Loops & Logic)
+### The Goal
+Write a loop that iterates from 1 to 20.
+### Logic
+* If divisible by 3, print "Fizz".
+* If divisible by 5, print "Buzz".
+* If divisible by both, print "FizzBuzz".
+### TS Task
+Ensure your function returns an array of strings.
+
+## The Object Architect (Interfaces & Objects)
+### The Goal
+Define a structure for a "Book" object.
+### Tasks
+* Create an object with properties for title, author, and year.
+* TS Task: Create an interface Book where year is optional (?) and author is a readonly property.
+
+## Array Transformer (Map & Filter)
+### The Goal
+* Given an array of numbers, create a new array containing only the squares of the even numbers.
+* Input: [1, 2, 3, 4, 5, 6]
+* Expected Output: [4, 16, 36]
+* TS Task: Use generics if you wrap this in a utility function.
+
+## The Truth Seeker (Truthiness & Nullish Coalescing)
+### The Goal: Write a function that accepts a "settings" object.
+### Task
+* If settings.theme is null or undefined, default to "dark".
+* Constraint: Use the nullish coalescing operator (??) to handle the default value.
+
+## Calculator Class (Classes & Methods)
+### The Goal: Create a SimpleCalculator class.
+* Methods: add(a, b) and subtract(a, b).
+* TS Task: Use private modifiers for a property called lastResult that stores the outcome of the most recent calculation.
+
+## The Async Fetcher (Promises & Async/Await)
+### The Goal: Simulate an API call.
+* Task: Create a function fetchData that returns a Promise. Use setTimeout to resolve it after 2 seconds with a dummy JSON object.
+* TS Task: Define a type for the response data so the compiler knows exactly what the "API" returns.
+
+## Dictionary Lookup (Record Types & Enums)
+### The Goal: Manage user roles.
+* TS Task: Define an enum for UserRole (Admin, Editor, Viewer).
+* Task: Use a Record<UserRole, string> to map each role to a description.
+
+## The Sum of Rest (Rest Parameters)
+### The Goal
+* Create a function sumAll that can take any number of arguments and return their total.
+* Logic: Use the ...args syntax.
+* TS Task: Ensure the parameter is typed as an array of numbers (number[]).
+
+## Script Sanitization
+### The Goal
+Neutralize strings that could contain malicious code and prepare them for safe storage or display.
+### Task
+* Create a utility function to sanitize raw user input that does the following:
+    * Trims leading/trailing whitespace.
+    * Escapes HTML special characters (preventing XSS).
+
+
+ReadLine: https://nodejs.org/api/readline.html
